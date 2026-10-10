@@ -5,7 +5,8 @@ services:
     restart: unless-stopped
     command: ["gateway", "run"]
     environment:
-      TZ: "ASIA/TOKYO"
+      TZ: "Asi/Tokyo"
+      HERMES_TIMEZONE: "Asia/Tokyo"
       HERMES_HOME: /opt/data
       HERMES_UID: ${HERMES_UID:-1000}
       HERMES_GID: ${HERMES_GID:-1000}
@@ -55,7 +56,7 @@ services:
     container_name: hermes-postgres
     restart: unless-stopped
     environment:
-      TZ: "ASIA/TOKYO"
+      TZ: "Asia/Tokyo"
       POSTGRES_USER: hermes
       POSTGRES_PASSWORD: ${PG_PASSWORD}
       POSTGRES_DB: hermes
@@ -73,7 +74,7 @@ services:
     restart: unless-stopped
     user: "${HERMES_UID:-1000}:${HERMES_GID:-1000}"
     environment:
-      TZ: "ASIA/TOKYO"
+      TZ: "Asia/Tokyo"
     ports:
       - "443:443"
       - "80:80"
