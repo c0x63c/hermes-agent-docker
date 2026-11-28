@@ -5,7 +5,7 @@ services:
     restart: unless-stopped
     command: ["gateway", "run"]
     environment:
-      TZ: "Asi/Tokyo"
+      TZ: "Asia/Tokyo"
       HERMES_TIMEZONE: "Asia/Tokyo"
       HERMES_HOME: /opt/data
       HERMES_UID: ${HERMES_UID:-1000}
